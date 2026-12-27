@@ -1,0 +1,224 @@
+[
+ {
+  "category": "🧠 AI: Foundations",
+  "topics": [
+   "What is Artificial Intelligence",
+   "History of Artificial Intelligence",
+   "Turing Test",
+   "Narrow, General and Super Intelligence",
+   "Symbolic AI and Expert Systems",
+   "Intelligent Agents",
+   "AI Winters",
+   "Moore's Law and Compute in AI"
+  ]
+ },
+ {
+  "category": "📊 Machine Learning",
+  "topics": [
+   "Machine Learning",
+   "Supervised Learning",
+   "Unsupervised Learning",
+   "Self-Supervised Learning",
+   "Reinforcement Learning",
+   "Overfitting and Regularization",
+   "Cross-Validation",
+   "Feature Engineering",
+   "Decision Trees and Random Forests",
+   "Gradient Boosting",
+   "Support Vector Machines",
+   "k-Means Clustering",
+   "Dimensionality Reduction (PCA)",
+   "Bias-Variance Tradeoff"
+  ]
+ },
+ {
+  "category": "🔗 Deep Learning",
+  "topics": [
+   "Artificial Neural Network",
+   "Backpropagation",
+   "Gradient Descent",
+   "Convolutional Neural Network",
+   "Recurrent Neural Network and LSTM",
+   "Transformer (deep learning)",
+   "Attention Mechanism",
+   "Autoencoders",
+   "Generative Adversarial Network",
+   "Diffusion Models",
+   "Batch Normalization",
+   "Activation Functions",
+   "Embeddings",
+   "Mixture of Experts"
+  ]
+ },
+ {
+  "category": "💬 Language Models",
+  "topics": [
+   "Natural Language Processing",
+   "Tokenization",
+   "Word Embeddings",
+   "Large Language Model",
+   "Pre-training and Fine-tuning",
+   "Instruction Tuning and RLHF",
+   "Prompt Engineering",
+   "Retrieval-Augmented Generation",
+   "In-Context Learning",
+   "Hallucination (AI)",
+   "Context Window",
+   "Quantization of Models",
+   "Small Language Models",
+   "Reasoning Models"
+  ]
+ },
+ {
+  "category": "👁️ Vision, Audio, Multimodal",
+  "topics": [
+   "Computer Vision",
+   "Image Classification",
+   "Object Detection",
+   "Image Segmentation",
+   "Optical Character Recognition",
+   "Speech Recognition",
+   "Text-to-Speech",
+   "Multimodal AI",
+   "Video Generation",
+   "Text-to-Image Models"
+  ]
+ },
+ {
+  "category": "🤖 Agents and Robotics",
+  "topics": [
+   "AI Agent",
+   "Tool Use in LLMs",
+   "Model Context Protocol",
+   "Multi-Agent Systems",
+   "Robotics",
+   "Autonomous Vehicles",
+   "Planning and Search in AI",
+   "Monte Carlo Tree Search",
+   "Embodied AI"
+  ]
+ },
+ {
+  "category": "🧮 Mathematics for AI",
+  "topics": [
+   "Linear Algebra for Machine Learning",
+   "Probability Theory",
+   "Bayes' Theorem",
+   "Information Entropy",
+   "Cross-Entropy Loss",
+   "Optimization (mathematics)",
+   "Matrix Calculus",
+   "Statistics for Machine Learning",
+   "Softmax Function",
+   "Kullback-Leibler Divergence"
+  ]
+ },
+ {
+  "category": "🖥️ Hardware and Systems",
+  "topics": [
+   "Graphics Processing Unit",
+   "Tensor Processing Unit",
+   "AI Accelerators",
+   "CUDA",
+   "Distributed Training",
+   "Inference Optimization",
+   "Vector Database",
+   "MLOps",
+   "Edge AI",
+   "Energy Use of AI"
+  ]
+ },
+ {
+  "category": "⚖️ Ethics, Safety, Law",
+  "topics": [
+   "AI Ethics",
+   "AI Alignment",
+   "AI Safety",
+   "Algorithmic Bias",
+   "Explainable AI",
+   "Privacy and AI",
+   "Deepfake",
+   "Copyright and AI",
+   "EU AI Act",
+   "AI Governance",
+   "Autonomous Weapons",
+   "Watermarking AI Content"
+  ]
+ },
+ {
+  "category": "🏥 Applications",
+  "topics": [
+   "AI in Healthcare",
+   "AI in Education",
+   "AI in Finance",
+   "AI in Law",
+   "AI in Science",
+   "AI in Agriculture",
+   "AI in Manufacturing",
+   "AI in Software Development",
+   "AI Recommendation Systems",
+   "Fraud Detection"
+  ]
+ },
+ {
+  "category": "🧑‍🔬 People and Milestones",
+  "topics": [
+   "Alan Turing",
+   "Geoffrey Hinton",
+   "Yann LeCun",
+   "Yoshua Bengio",
+   "Demis Hassabis",
+   "Ilya Sutskever",
+   "Dartmouth Workshop",
+   "Deep Blue",
+   "AlphaGo",
+   "AlphaFold",
+   "ImageNet",
+   "Attention Is All You Need",
+   "GPT (language model)",
+   "BERT (language model)"
+  ]
+ },
+ {
+  "category": "⭐ Religion",
+  "topics": [
+   "Catholic Church History",
+   "Saints",
+   "Pope",
+   "Vatican",
+   "Catholic Sacraments",
+   "Catholic Theology"
+  ]
+ },
+ {
+  "category": "🕐 History",
+  "topics": [
+   "Titanic Disaster Story",
+   "Jack the Ripper Case",
+   "Bermuda Triangle Legend",
+   "Egyptian Pharaohs Secrets",
+   "Roman Empire Rise Fall",
+   "Viking Warriors Culture"
+  ]
+ },
+ {
+  "category": "⚡ Science",
+  "topics": [
+   "Black Holes Space Mystery",
+   "Time Travel Possibilities",
+   "Human Brain Mysteries",
+   "DNA Genetic Secrets",
+   "Artificial Intelligence Future",
+   "Mars Colonization Plan"
+  ]
+ },
+ {
+  "category": "💻 Technology",
+  "topics": [
+   "iPhone Revolution Apple",
+   "Tesla Electric Future",
+   "Bitcoin Cryptocurrency Rise",
+   "Cybersecurity Hacking Threats"
+  ]
+ }
+]
