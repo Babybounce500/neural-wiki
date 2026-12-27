@@ -236,6 +236,16 @@ check('collectRefs Bereich', NS.collectRefs(NS.parse('SUM(A1:B2)+C3'), 'Sheet1')
   check('Quelltext ohne new Function', /new\s+Function\s*\(/.test(src), false);
 })();
 
+// ---------- Sortieren mit relativen Bezuegen (Zeilenformeln) ----------
+(function () {
+  var b = new NS.Book(); b.addSheet('S');
+  var rowsData = [[3, 10], [1, 20], [2, 30]];
+  rowsData.forEach(function (d, i) { b.setRaw('S', 0, i, String(d[0])); b.setRaw('S', 1, i, String(d[1])); b.setRaw('S', 2, i, '=A' + (i + 1) + '*B' + (i + 1)); });
+  b.sortRange('S', 0, 0, 2, 2, 0, true);
+  check('sort A', [0, 1, 2].map(function (r) { return b.valueAt('S', 0, r); }), [1, 2, 3]);
+  check('sort Formel folgt Zeile', [0, 1, 2].map(function (r) { return b.valueAt('S', 2, r); }), [20, 60, 30]);
+})();
+
 // ---------- Ergebnis ----------
 var total = passed + failed;
 console.log('Formel-Tests: ' + passed + ' von ' + total + ' bestanden, ' + failed + ' fehlgeschlagen.');
