@@ -1,224 +1,2130 @@
 [
  {
-  "category": "🧠 AI: Foundations",
-  "topics": [
-   "What is Artificial Intelligence",
-   "History of Artificial Intelligence",
-   "Turing Test",
-   "Narrow, General and Super Intelligence",
-   "Symbolic AI and Expert Systems",
-   "Intelligent Agents",
-   "AI Winters",
-   "Moore's Law and Compute in AI"
+  "title": "Artificial Intelligence",
+  "children": [
+   {
+    "title": "AI: Foundations",
+    "children": [
+     {
+      "title": "What is Artificial Intelligence",
+      "children": []
+     },
+     {
+      "title": "History of Artificial Intelligence",
+      "children": []
+     },
+     {
+      "title": "Turing Test",
+      "children": []
+     },
+     {
+      "title": "Narrow, General and Super Intelligence",
+      "children": []
+     },
+     {
+      "title": "Symbolic AI and Expert Systems",
+      "children": []
+     },
+     {
+      "title": "Intelligent Agents",
+      "children": []
+     },
+     {
+      "title": "AI Winters",
+      "children": []
+     },
+     {
+      "title": "Moore's Law and Compute in AI",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Machine Learning",
+    "children": [
+     {
+      "title": "Machine Learning",
+      "children": []
+     },
+     {
+      "title": "Supervised Learning",
+      "children": []
+     },
+     {
+      "title": "Unsupervised Learning",
+      "children": []
+     },
+     {
+      "title": "Self-Supervised Learning",
+      "children": []
+     },
+     {
+      "title": "Reinforcement Learning",
+      "children": []
+     },
+     {
+      "title": "Overfitting and Regularization",
+      "children": []
+     },
+     {
+      "title": "Cross-Validation",
+      "children": []
+     },
+     {
+      "title": "Feature Engineering",
+      "children": []
+     },
+     {
+      "title": "Decision Trees and Random Forests",
+      "children": []
+     },
+     {
+      "title": "Gradient Boosting",
+      "children": []
+     },
+     {
+      "title": "Support Vector Machines",
+      "children": []
+     },
+     {
+      "title": "k-Means Clustering",
+      "children": []
+     },
+     {
+      "title": "Dimensionality Reduction (PCA)",
+      "children": []
+     },
+     {
+      "title": "Bias-Variance Tradeoff",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Deep Learning",
+    "children": [
+     {
+      "title": "Artificial Neural Network",
+      "children": []
+     },
+     {
+      "title": "Backpropagation",
+      "children": []
+     },
+     {
+      "title": "Gradient Descent",
+      "children": []
+     },
+     {
+      "title": "Convolutional Neural Network",
+      "children": []
+     },
+     {
+      "title": "Recurrent Neural Network and LSTM",
+      "children": []
+     },
+     {
+      "title": "Transformer (deep learning)",
+      "children": []
+     },
+     {
+      "title": "Attention Mechanism",
+      "children": []
+     },
+     {
+      "title": "Autoencoders",
+      "children": []
+     },
+     {
+      "title": "Generative Adversarial Network",
+      "children": []
+     },
+     {
+      "title": "Diffusion Models",
+      "children": []
+     },
+     {
+      "title": "Batch Normalization",
+      "children": []
+     },
+     {
+      "title": "Activation Functions",
+      "children": []
+     },
+     {
+      "title": "Embeddings",
+      "children": []
+     },
+     {
+      "title": "Mixture of Experts",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Language Models",
+    "children": [
+     {
+      "title": "Natural Language Processing",
+      "children": []
+     },
+     {
+      "title": "Tokenization",
+      "children": []
+     },
+     {
+      "title": "Word Embeddings",
+      "children": []
+     },
+     {
+      "title": "Large Language Model",
+      "children": []
+     },
+     {
+      "title": "Pre-training and Fine-tuning",
+      "children": []
+     },
+     {
+      "title": "Instruction Tuning and RLHF",
+      "children": []
+     },
+     {
+      "title": "Prompt Engineering",
+      "children": []
+     },
+     {
+      "title": "Retrieval-Augmented Generation",
+      "children": []
+     },
+     {
+      "title": "In-Context Learning",
+      "children": []
+     },
+     {
+      "title": "Hallucination (AI)",
+      "children": []
+     },
+     {
+      "title": "Context Window",
+      "children": []
+     },
+     {
+      "title": "Quantization of Models",
+      "children": []
+     },
+     {
+      "title": "Small Language Models",
+      "children": []
+     },
+     {
+      "title": "Reasoning Models",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Vision, Audio, Multimodal",
+    "children": [
+     {
+      "title": "Computer Vision",
+      "children": []
+     },
+     {
+      "title": "Image Classification",
+      "children": []
+     },
+     {
+      "title": "Object Detection",
+      "children": []
+     },
+     {
+      "title": "Image Segmentation",
+      "children": []
+     },
+     {
+      "title": "Optical Character Recognition",
+      "children": []
+     },
+     {
+      "title": "Speech Recognition",
+      "children": []
+     },
+     {
+      "title": "Text-to-Speech",
+      "children": []
+     },
+     {
+      "title": "Multimodal AI",
+      "children": []
+     },
+     {
+      "title": "Video Generation",
+      "children": []
+     },
+     {
+      "title": "Text-to-Image Models",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Agents and Robotics",
+    "children": [
+     {
+      "title": "AI Agent",
+      "children": []
+     },
+     {
+      "title": "Tool Use in LLMs",
+      "children": []
+     },
+     {
+      "title": "Model Context Protocol",
+      "children": []
+     },
+     {
+      "title": "Multi-Agent Systems",
+      "children": []
+     },
+     {
+      "title": "Robotics",
+      "children": []
+     },
+     {
+      "title": "Autonomous Vehicles",
+      "children": []
+     },
+     {
+      "title": "Planning and Search in AI",
+      "children": []
+     },
+     {
+      "title": "Monte Carlo Tree Search",
+      "children": []
+     },
+     {
+      "title": "Embodied AI",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Mathematics for AI",
+    "children": [
+     {
+      "title": "Linear Algebra for Machine Learning",
+      "children": []
+     },
+     {
+      "title": "Probability Theory",
+      "children": []
+     },
+     {
+      "title": "Bayes' Theorem",
+      "children": []
+     },
+     {
+      "title": "Information Entropy",
+      "children": []
+     },
+     {
+      "title": "Cross-Entropy Loss",
+      "children": []
+     },
+     {
+      "title": "Optimization (mathematics)",
+      "children": []
+     },
+     {
+      "title": "Matrix Calculus",
+      "children": []
+     },
+     {
+      "title": "Statistics for Machine Learning",
+      "children": []
+     },
+     {
+      "title": "Softmax Function",
+      "children": []
+     },
+     {
+      "title": "Kullback-Leibler Divergence",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Hardware and Systems",
+    "children": [
+     {
+      "title": "Graphics Processing Unit",
+      "children": []
+     },
+     {
+      "title": "Tensor Processing Unit",
+      "children": []
+     },
+     {
+      "title": "AI Accelerators",
+      "children": []
+     },
+     {
+      "title": "CUDA",
+      "children": []
+     },
+     {
+      "title": "Distributed Training",
+      "children": []
+     },
+     {
+      "title": "Inference Optimization",
+      "children": []
+     },
+     {
+      "title": "Vector Database",
+      "children": []
+     },
+     {
+      "title": "MLOps",
+      "children": []
+     },
+     {
+      "title": "Edge AI",
+      "children": []
+     },
+     {
+      "title": "Energy Use of AI",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Ethics, Safety, Law",
+    "children": [
+     {
+      "title": "AI Ethics",
+      "children": []
+     },
+     {
+      "title": "AI Alignment",
+      "children": []
+     },
+     {
+      "title": "AI Safety",
+      "children": []
+     },
+     {
+      "title": "Algorithmic Bias",
+      "children": []
+     },
+     {
+      "title": "Explainable AI",
+      "children": []
+     },
+     {
+      "title": "Privacy and AI",
+      "children": []
+     },
+     {
+      "title": "Deepfake",
+      "children": []
+     },
+     {
+      "title": "Copyright and AI",
+      "children": []
+     },
+     {
+      "title": "EU AI Act",
+      "children": []
+     },
+     {
+      "title": "AI Governance",
+      "children": []
+     },
+     {
+      "title": "Autonomous Weapons",
+      "children": []
+     },
+     {
+      "title": "Watermarking AI Content",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "AI Applications",
+    "children": [
+     {
+      "title": "AI in Healthcare",
+      "children": []
+     },
+     {
+      "title": "AI in Education",
+      "children": []
+     },
+     {
+      "title": "AI in Finance",
+      "children": []
+     },
+     {
+      "title": "AI in Law",
+      "children": []
+     },
+     {
+      "title": "AI in Science",
+      "children": []
+     },
+     {
+      "title": "AI in Agriculture",
+      "children": []
+     },
+     {
+      "title": "AI in Manufacturing",
+      "children": []
+     },
+     {
+      "title": "AI in Software Development",
+      "children": []
+     },
+     {
+      "title": "AI Recommendation Systems",
+      "children": []
+     },
+     {
+      "title": "Fraud Detection",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "People and Milestones",
+    "children": [
+     {
+      "title": "Alan Turing",
+      "children": []
+     },
+     {
+      "title": "Geoffrey Hinton",
+      "children": []
+     },
+     {
+      "title": "Yann LeCun",
+      "children": []
+     },
+     {
+      "title": "Yoshua Bengio",
+      "children": []
+     },
+     {
+      "title": "Demis Hassabis",
+      "children": []
+     },
+     {
+      "title": "Ilya Sutskever",
+      "children": []
+     },
+     {
+      "title": "Dartmouth Workshop",
+      "children": []
+     },
+     {
+      "title": "Deep Blue",
+      "children": []
+     },
+     {
+      "title": "AlphaGo",
+      "children": []
+     },
+     {
+      "title": "AlphaFold",
+      "children": []
+     },
+     {
+      "title": "ImageNet",
+      "children": []
+     },
+     {
+      "title": "Attention Is All You Need",
+      "children": []
+     },
+     {
+      "title": "GPT (language model)",
+      "children": []
+     },
+     {
+      "title": "BERT (language model)",
+      "children": []
+     }
+    ]
+   }
   ]
  },
  {
-  "category": "📊 Machine Learning",
-  "topics": [
-   "Machine Learning",
-   "Supervised Learning",
-   "Unsupervised Learning",
-   "Self-Supervised Learning",
-   "Reinforcement Learning",
-   "Overfitting and Regularization",
-   "Cross-Validation",
-   "Feature Engineering",
-   "Decision Trees and Random Forests",
-   "Gradient Boosting",
-   "Support Vector Machines",
-   "k-Means Clustering",
-   "Dimensionality Reduction (PCA)",
-   "Bias-Variance Tradeoff"
+  "title": "Antiquity",
+  "children": [
+   {
+    "title": "Ancient Egypt",
+    "children": []
+   },
+   {
+    "title": "Egyptian Pharaohs",
+    "children": []
+   },
+   {
+    "title": "Mesopotamia and Sumer",
+    "children": []
+   },
+   {
+    "title": "Babylon and Assyria",
+    "children": []
+   },
+   {
+    "title": "Ancient Greece",
+    "children": []
+   },
+   {
+    "title": "Athens and Sparta",
+    "children": []
+   },
+   {
+    "title": "Alexander the Great and the Hellenistic World",
+    "children": []
+   },
+   {
+    "title": "Roman Republic",
+    "children": []
+   },
+   {
+    "title": "Roman Empire Rise and Fall",
+    "children": []
+   },
+   {
+    "title": "Ancient Persia",
+    "children": []
+   },
+   {
+    "title": "Ancient India",
+    "children": []
+   },
+   {
+    "title": "Ancient China",
+    "children": []
+   },
+   {
+    "title": "Phoenicians and Carthage",
+    "children": []
+   },
+   {
+    "title": "Celts and Germanic Tribes",
+    "children": []
+   },
+   {
+    "title": "Ancient Philosophy",
+    "children": []
+   },
+   {
+    "title": "Ancient Science and Medicine",
+    "children": []
+   },
+   {
+    "title": "Ancient Engineering and Technology",
+    "children": []
+   },
+   {
+    "title": "Ancient Warfare",
+    "children": []
+   },
+   {
+    "title": "Ancient Trade and Economy",
+    "children": []
+   },
+   {
+    "title": "Ancient Religion and Mythology",
+    "children": []
+   },
+   {
+    "title": "Daily Life in Antiquity",
+    "children": []
+   },
+   {
+    "title": "Writing Systems of Antiquity",
+    "children": []
+   }
   ]
  },
  {
-  "category": "🔗 Deep Learning",
-  "topics": [
-   "Artificial Neural Network",
-   "Backpropagation",
-   "Gradient Descent",
-   "Convolutional Neural Network",
-   "Recurrent Neural Network and LSTM",
-   "Transformer (deep learning)",
-   "Attention Mechanism",
-   "Autoencoders",
-   "Generative Adversarial Network",
-   "Diffusion Models",
-   "Batch Normalization",
-   "Activation Functions",
-   "Embeddings",
-   "Mixture of Experts"
+  "title": "Middle Ages",
+  "children": [
+   {
+    "title": "Early Middle Ages",
+    "children": []
+   },
+   {
+    "title": "High Middle Ages",
+    "children": []
+   },
+   {
+    "title": "Late Middle Ages",
+    "children": []
+   },
+   {
+    "title": "Byzantine Empire",
+    "children": []
+   },
+   {
+    "title": "Islamic Golden Age",
+    "children": []
+   },
+   {
+    "title": "Vikings and Norse Culture",
+    "children": []
+   },
+   {
+    "title": "Feudalism and Manorialism",
+    "children": []
+   },
+   {
+    "title": "The Crusades",
+    "children": []
+   },
+   {
+    "title": "Medieval Monasticism",
+    "children": []
+   },
+   {
+    "title": "Medieval Guilds and Towns",
+    "children": []
+   },
+   {
+    "title": "Romanesque and Gothic Architecture",
+    "children": []
+   },
+   {
+    "title": "Medieval Universities and Scholasticism",
+    "children": []
+   },
+   {
+    "title": "Medieval Science and Technology",
+    "children": []
+   },
+   {
+    "title": "Medieval Warfare and Castles",
+    "children": []
+   },
+   {
+    "title": "Daily Life in the Middle Ages",
+    "children": []
+   },
+   {
+    "title": "The Black Death",
+    "children": []
+   },
+   {
+    "title": "Medieval Literature",
+    "children": []
+   },
+   {
+    "title": "Medieval Law and Kingship",
+    "children": []
+   },
+   {
+    "title": "Medieval Agriculture",
+    "children": []
+   },
+   {
+    "title": "Medieval Medicine",
+    "children": []
+   },
+   {
+    "title": "Medieval Trade and the Hanseatic League",
+    "children": []
+   },
+   {
+    "title": "Illuminated Manuscripts and Scriptoria",
+    "children": []
+   }
   ]
  },
  {
-  "category": "💬 Language Models",
-  "topics": [
-   "Natural Language Processing",
-   "Tokenization",
-   "Word Embeddings",
-   "Large Language Model",
-   "Pre-training and Fine-tuning",
-   "Instruction Tuning and RLHF",
-   "Prompt Engineering",
-   "Retrieval-Augmented Generation",
-   "In-Context Learning",
-   "Hallucination (AI)",
-   "Context Window",
-   "Quantization of Models",
-   "Small Language Models",
-   "Reasoning Models"
+  "title": "Crafts and Trades",
+  "children": [
+   {
+    "title": "Blacksmithing",
+    "children": [
+     {
+      "title": "Forge and Tools",
+      "children": []
+     },
+     {
+      "title": "Iron and Steel Making",
+      "children": []
+     },
+     {
+      "title": "Forge Welding",
+      "children": []
+     },
+     {
+      "title": "Heat Treatment of Steel",
+      "children": []
+     },
+     {
+      "title": "Swordsmithing",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Carpentry and Woodworking",
+    "children": [
+     {
+      "title": "Wood Joints",
+      "children": []
+     },
+     {
+      "title": "Timber Framing",
+      "children": []
+     },
+     {
+      "title": "Wood Species and Properties",
+      "children": []
+     },
+     {
+      "title": "Hand Tools for Wood",
+      "children": []
+     },
+     {
+      "title": "Furniture Making",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Masonry and Stonework",
+    "children": [
+     {
+      "title": "Stone Cutting",
+      "children": []
+     },
+     {
+      "title": "Brick Laying",
+      "children": []
+     },
+     {
+      "title": "Lime Mortar",
+      "children": []
+     },
+     {
+      "title": "Arches and Vaults",
+      "children": []
+     }
+    ]
+   },
+   {
+    "title": "Pottery and Ceramics",
+    "children": []
+   },
+   {
+    "title": "Weaving and Textiles",
+    "children": []
+   },
+   {
+    "title": "Spinning and Dyeing",
+    "children": []
+   },
+   {
+    "title": "Leatherworking and Tanning",
+    "children": []
+   },
+   {
+    "title": "Glassmaking",
+    "children": []
+   },
+   {
+    "title": "Baking and Bread",
+    "children": []
+   },
+   {
+    "title": "Brewing and Winemaking",
+    "children": []
+   },
+   {
+    "title": "Cooperage and Barrel Making",
+    "children": []
+   },
+   {
+    "title": "Shipbuilding",
+    "children": []
+   },
+   {
+    "title": "Papermaking and Printing",
+    "children": []
+   },
+   {
+    "title": "Goldsmithing and Jewelry",
+    "children": []
+   },
+   {
+    "title": "Clock and Watchmaking",
+    "children": []
+   },
+   {
+    "title": "Roofing and Thatching",
+    "children": []
+   },
+   {
+    "title": "Plumbing",
+    "children": []
+   },
+   {
+    "title": "Electrical Trades",
+    "children": []
+   },
+   {
+    "title": "Welding",
+    "children": []
+   },
+   {
+    "title": "Machining and Metalworking",
+    "children": []
+   },
+   {
+    "title": "Cooking and Culinary Arts",
+    "children": []
+   },
+   {
+    "title": "Butchery and Food Preservation",
+    "children": []
+   },
+   {
+    "title": "Gardening and Horticulture",
+    "children": []
+   },
+   {
+    "title": "Basket Weaving and Rope Making",
+    "children": []
+   }
   ]
  },
  {
-  "category": "👁️ Vision, Audio, Multimodal",
-  "topics": [
-   "Computer Vision",
-   "Image Classification",
-   "Object Detection",
-   "Image Segmentation",
-   "Optical Character Recognition",
-   "Speech Recognition",
-   "Text-to-Speech",
-   "Multimodal AI",
-   "Video Generation",
-   "Text-to-Image Models"
+  "title": "Medieval and Ancient Technology",
+  "children": [
+   {
+    "title": "Water Mills and Wind Mills",
+    "children": []
+   },
+   {
+    "title": "The Plough and Medieval Farming Tools",
+    "children": []
+   },
+   {
+    "title": "Roman Concrete",
+    "children": []
+   },
+   {
+    "title": "Aqueducts and Roads",
+    "children": []
+   },
+   {
+    "title": "Siege Engines",
+    "children": []
+   },
+   {
+    "title": "Medieval Armor",
+    "children": []
+   },
+   {
+    "title": "Navigation and the Astrolabe",
+    "children": []
+   },
+   {
+    "title": "The Printing Press",
+    "children": []
+   },
+   {
+    "title": "Early Clocks",
+    "children": []
+   },
+   {
+    "title": "Medieval Bridges and Cathedrals",
+    "children": []
+   },
+   {
+    "title": "Ancient Metallurgy",
+    "children": []
+   },
+   {
+    "title": "Egyptian Pyramid Construction",
+    "children": []
+   },
+   {
+    "title": "Greek Mechanics (Archimedes, Hero)",
+    "children": []
+   },
+   {
+    "title": "Chinese Inventions (paper, gunpowder, compass)",
+    "children": []
+   }
   ]
  },
  {
-  "category": "🤖 Agents and Robotics",
-  "topics": [
-   "AI Agent",
-   "Tool Use in LLMs",
-   "Model Context Protocol",
-   "Multi-Agent Systems",
-   "Robotics",
-   "Autonomous Vehicles",
-   "Planning and Search in AI",
-   "Monte Carlo Tree Search",
-   "Embodied AI"
+  "title": "Catholicism",
+  "children": [
+   {
+    "title": "Catholic Church History",
+    "children": []
+   },
+   {
+    "title": "Popes",
+    "children": []
+   },
+   {
+    "title": "Saints",
+    "children": []
+   },
+   {
+    "title": "Vatican",
+    "children": []
+   },
+   {
+    "title": "Catholic Sacraments",
+    "children": []
+   },
+   {
+    "title": "Catholic Theology",
+    "children": []
+   },
+   {
+    "title": "Catholic Liturgy and Mass",
+    "children": []
+   },
+   {
+    "title": "Canon Law",
+    "children": []
+   },
+   {
+    "title": "Catholic Social Teaching",
+    "children": []
+   },
+   {
+    "title": "Church Fathers",
+    "children": []
+   },
+   {
+    "title": "Monastic Orders",
+    "children": []
+   },
+   {
+    "title": "Ecumenical Councils",
+    "children": []
+   },
+   {
+    "title": "Catholic Art and Music",
+    "children": []
+   },
+   {
+    "title": "Marian Devotion",
+    "children": []
+   },
+   {
+    "title": "Catholic Prayer and Spirituality",
+    "children": []
+   }
   ]
  },
  {
-  "category": "🧮 Mathematics for AI",
-  "topics": [
-   "Linear Algebra for Machine Learning",
-   "Probability Theory",
-   "Bayes' Theorem",
-   "Information Entropy",
-   "Cross-Entropy Loss",
-   "Optimization (mathematics)",
-   "Matrix Calculus",
-   "Statistics for Machine Learning",
-   "Softmax Function",
-   "Kullback-Leibler Divergence"
+  "title": "Religions and Philosophy",
+  "children": [
+   {
+    "title": "Judaism",
+    "children": []
+   },
+   {
+    "title": "Christianity",
+    "children": []
+   },
+   {
+    "title": "Islam",
+    "children": []
+   },
+   {
+    "title": "Hinduism",
+    "children": []
+   },
+   {
+    "title": "Buddhism",
+    "children": []
+   },
+   {
+    "title": "Taoism and Confucianism",
+    "children": []
+   },
+   {
+    "title": "Greek Philosophy",
+    "children": []
+   },
+   {
+    "title": "Medieval Philosophy",
+    "children": []
+   },
+   {
+    "title": "Modern Philosophy",
+    "children": []
+   },
+   {
+    "title": "Ethics",
+    "children": []
+   },
+   {
+    "title": "Logic",
+    "children": []
+   },
+   {
+    "title": "Epistemology",
+    "children": []
+   },
+   {
+    "title": "Political Philosophy",
+    "children": []
+   },
+   {
+    "title": "Philosophy of Mind",
+    "children": []
+   },
+   {
+    "title": "Mythology of the World",
+    "children": []
+   }
   ]
  },
  {
-  "category": "🖥️ Hardware and Systems",
-  "topics": [
-   "Graphics Processing Unit",
-   "Tensor Processing Unit",
-   "AI Accelerators",
-   "CUDA",
-   "Distributed Training",
-   "Inference Optimization",
-   "Vector Database",
-   "MLOps",
-   "Edge AI",
-   "Energy Use of AI"
+  "title": "Mathematics",
+  "children": [
+   {
+    "title": "Arithmetic",
+    "children": []
+   },
+   {
+    "title": "Algebra",
+    "children": []
+   },
+   {
+    "title": "Geometry",
+    "children": []
+   },
+   {
+    "title": "Trigonometry",
+    "children": []
+   },
+   {
+    "title": "Calculus",
+    "children": []
+   },
+   {
+    "title": "Linear Algebra",
+    "children": []
+   },
+   {
+    "title": "Probability and Statistics",
+    "children": []
+   },
+   {
+    "title": "Number Theory",
+    "children": []
+   },
+   {
+    "title": "Discrete Mathematics",
+    "children": []
+   },
+   {
+    "title": "Graph Theory",
+    "children": []
+   },
+   {
+    "title": "Mathematical Logic",
+    "children": []
+   },
+   {
+    "title": "History of Mathematics",
+    "children": []
+   },
+   {
+    "title": "Famous Formulas",
+    "children": []
+   },
+   {
+    "title": "Financial Mathematics",
+    "children": []
+   }
   ]
  },
  {
-  "category": "⚖️ Ethics, Safety, Law",
-  "topics": [
-   "AI Ethics",
-   "AI Alignment",
-   "AI Safety",
-   "Algorithmic Bias",
-   "Explainable AI",
-   "Privacy and AI",
-   "Deepfake",
-   "Copyright and AI",
-   "EU AI Act",
-   "AI Governance",
-   "Autonomous Weapons",
-   "Watermarking AI Content"
+  "title": "Physics",
+  "children": [
+   {
+    "title": "Classical Mechanics",
+    "children": []
+   },
+   {
+    "title": "Thermodynamics",
+    "children": []
+   },
+   {
+    "title": "Electromagnetism",
+    "children": []
+   },
+   {
+    "title": "Optics",
+    "children": []
+   },
+   {
+    "title": "Quantum Mechanics",
+    "children": []
+   },
+   {
+    "title": "Relativity",
+    "children": []
+   },
+   {
+    "title": "Nuclear Physics",
+    "children": []
+   },
+   {
+    "title": "Particle Physics",
+    "children": []
+   },
+   {
+    "title": "Fluid Dynamics",
+    "children": []
+   },
+   {
+    "title": "Astrophysics",
+    "children": []
+   },
+   {
+    "title": "History of Physics",
+    "children": []
+   },
+   {
+    "title": "Units and Measurement",
+    "children": []
+   }
   ]
  },
  {
-  "category": "🏥 Applications",
-  "topics": [
-   "AI in Healthcare",
-   "AI in Education",
-   "AI in Finance",
-   "AI in Law",
-   "AI in Science",
-   "AI in Agriculture",
-   "AI in Manufacturing",
-   "AI in Software Development",
-   "AI Recommendation Systems",
-   "Fraud Detection"
+  "title": "Chemistry",
+  "children": [
+   {
+    "title": "Periodic Table",
+    "children": []
+   },
+   {
+    "title": "Chemical Bonds",
+    "children": []
+   },
+   {
+    "title": "Chemical Reactions",
+    "children": []
+   },
+   {
+    "title": "Organic Chemistry",
+    "children": []
+   },
+   {
+    "title": "Inorganic Chemistry",
+    "children": []
+   },
+   {
+    "title": "Biochemistry",
+    "children": []
+   },
+   {
+    "title": "Materials Science",
+    "children": []
+   },
+   {
+    "title": "Alchemy and the History of Chemistry",
+    "children": []
+   },
+   {
+    "title": "Acids and Bases",
+    "children": []
+   },
+   {
+    "title": "Metals and Alloys",
+    "children": []
+   }
   ]
  },
  {
-  "category": "🧑‍🔬 People and Milestones",
-  "topics": [
-   "Alan Turing",
-   "Geoffrey Hinton",
-   "Yann LeCun",
-   "Yoshua Bengio",
-   "Demis Hassabis",
-   "Ilya Sutskever",
-   "Dartmouth Workshop",
-   "Deep Blue",
-   "AlphaGo",
-   "AlphaFold",
-   "ImageNet",
-   "Attention Is All You Need",
-   "GPT (language model)",
-   "BERT (language model)"
+  "title": "Biology and Nature",
+  "children": [
+   {
+    "title": "Cell Biology",
+    "children": []
+   },
+   {
+    "title": "Genetics and DNA",
+    "children": []
+   },
+   {
+    "title": "Evolution",
+    "children": []
+   },
+   {
+    "title": "Human Anatomy",
+    "children": []
+   },
+   {
+    "title": "Neuroscience",
+    "children": []
+   },
+   {
+    "title": "Microbiology",
+    "children": []
+   },
+   {
+    "title": "Ecology",
+    "children": []
+   },
+   {
+    "title": "Botany",
+    "children": []
+   },
+   {
+    "title": "Zoology",
+    "children": []
+   },
+   {
+    "title": "Marine Biology",
+    "children": []
+   },
+   {
+    "title": "Mycology",
+    "children": []
+   },
+   {
+    "title": "Paleontology",
+    "children": []
+   }
   ]
  },
  {
-  "category": "⭐ Religion",
-  "topics": [
-   "Catholic Church History",
-   "Saints",
-   "Pope",
-   "Vatican",
-   "Catholic Sacraments",
-   "Catholic Theology"
+  "title": "Earth and Space",
+  "children": [
+   {
+    "title": "Solar System",
+    "children": []
+   },
+   {
+    "title": "Stars and Galaxies",
+    "children": []
+   },
+   {
+    "title": "Black Holes",
+    "children": []
+   },
+   {
+    "title": "Cosmology",
+    "children": []
+   },
+   {
+    "title": "Space Exploration",
+    "children": []
+   },
+   {
+    "title": "Geology",
+    "children": []
+   },
+   {
+    "title": "Plate Tectonics",
+    "children": []
+   },
+   {
+    "title": "Weather and Climate",
+    "children": []
+   },
+   {
+    "title": "Climate Change",
+    "children": []
+   },
+   {
+    "title": "Oceans",
+    "children": []
+   },
+   {
+    "title": "Natural Disasters",
+    "children": []
+   },
+   {
+    "title": "Mapping and Cartography",
+    "children": []
+   }
   ]
  },
  {
-  "category": "🕐 History",
-  "topics": [
-   "Titanic Disaster Story",
-   "Jack the Ripper Case",
-   "Bermuda Triangle Legend",
-   "Egyptian Pharaohs Secrets",
-   "Roman Empire Rise Fall",
-   "Viking Warriors Culture"
+  "title": "Medicine and Health",
+  "children": [
+   {
+    "title": "Human Physiology",
+    "children": []
+   },
+   {
+    "title": "Common Diseases",
+    "children": []
+   },
+   {
+    "title": "Infectious Diseases and Vaccines",
+    "children": []
+   },
+   {
+    "title": "Nutrition",
+    "children": []
+   },
+   {
+    "title": "Sleep",
+    "children": []
+   },
+   {
+    "title": "Mental Health",
+    "children": []
+   },
+   {
+    "title": "First Aid",
+    "children": []
+   },
+   {
+    "title": "Pharmacology",
+    "children": []
+   },
+   {
+    "title": "History of Medicine",
+    "children": []
+   },
+   {
+    "title": "Herbal and Traditional Medicine",
+    "children": []
+   },
+   {
+    "title": "Public Health",
+    "children": []
+   },
+   {
+    "title": "Sports Medicine",
+    "children": []
+   }
   ]
  },
  {
-  "category": "⚡ Science",
-  "topics": [
-   "Black Holes Space Mystery",
-   "Time Travel Possibilities",
-   "Human Brain Mysteries",
-   "DNA Genetic Secrets",
-   "Artificial Intelligence Future",
-   "Mars Colonization Plan"
+  "title": "Engineering and Technology",
+  "children": [
+   {
+    "title": "Mechanical Engineering",
+    "children": []
+   },
+   {
+    "title": "Civil Engineering",
+    "children": []
+   },
+   {
+    "title": "Electrical Engineering",
+    "children": []
+   },
+   {
+    "title": "Electronics",
+    "children": []
+   },
+   {
+    "title": "Chemical Engineering",
+    "children": []
+   },
+   {
+    "title": "Materials and Manufacturing",
+    "children": []
+   },
+   {
+    "title": "Energy and Power Generation",
+    "children": []
+   },
+   {
+    "title": "Renewable Energy",
+    "children": []
+   },
+   {
+    "title": "Transportation Technology",
+    "children": []
+   },
+   {
+    "title": "Aerospace Engineering",
+    "children": []
+   },
+   {
+    "title": "3D Printing",
+    "children": []
+   },
+   {
+    "title": "Robotics Engineering",
+    "children": []
+   },
+   {
+    "title": "Telecommunications",
+    "children": []
+   },
+   {
+    "title": "Construction Technology",
+    "children": []
+   }
   ]
  },
  {
-  "category": "💻 Technology",
-  "topics": [
-   "iPhone Revolution Apple",
-   "Tesla Electric Future",
-   "Bitcoin Cryptocurrency Rise",
-   "Cybersecurity Hacking Threats"
+  "title": "Computing and Programming",
+  "children": [
+   {
+    "title": "History of Computing",
+    "children": []
+   },
+   {
+    "title": "Algorithms and Data Structures",
+    "children": []
+   },
+   {
+    "title": "Programming Languages",
+    "children": []
+   },
+   {
+    "title": "Python",
+    "children": []
+   },
+   {
+    "title": "JavaScript and the Web",
+    "children": []
+   },
+   {
+    "title": "Databases",
+    "children": []
+   },
+   {
+    "title": "Operating Systems",
+    "children": []
+   },
+   {
+    "title": "Computer Networks",
+    "children": []
+   },
+   {
+    "title": "Cybersecurity",
+    "children": []
+   },
+   {
+    "title": "Cryptography",
+    "children": []
+   },
+   {
+    "title": "Software Engineering",
+    "children": []
+   },
+   {
+    "title": "Version Control and Git",
+    "children": []
+   },
+   {
+    "title": "Cloud Computing",
+    "children": []
+   },
+   {
+    "title": "Blockchain",
+    "children": []
+   },
+   {
+    "title": "Quantum Computing",
+    "children": []
+   },
+   {
+    "title": "Vibe Coding",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Economics, Finance, Business",
+  "children": [
+   {
+    "title": "Microeconomics",
+    "children": []
+   },
+   {
+    "title": "Macroeconomics",
+    "children": []
+   },
+   {
+    "title": "Money and Banking",
+    "children": []
+   },
+   {
+    "title": "Stock Markets",
+    "children": []
+   },
+   {
+    "title": "Investing Basics",
+    "children": []
+   },
+   {
+    "title": "Insurance",
+    "children": []
+   },
+   {
+    "title": "Taxes",
+    "children": []
+   },
+   {
+    "title": "Accounting",
+    "children": []
+   },
+   {
+    "title": "Entrepreneurship",
+    "children": []
+   },
+   {
+    "title": "Marketing",
+    "children": []
+   },
+   {
+    "title": "Management",
+    "children": []
+   },
+   {
+    "title": "Economic History",
+    "children": []
+   },
+   {
+    "title": "Behavioral Economics",
+    "children": []
+   },
+   {
+    "title": "Retirement and Pensions",
+    "children": []
+   },
+   {
+    "title": "Cryptocurrencies",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Law and Politics",
+  "children": [
+   {
+    "title": "Constitutional Law",
+    "children": []
+   },
+   {
+    "title": "Civil Law",
+    "children": []
+   },
+   {
+    "title": "Criminal Law",
+    "children": []
+   },
+   {
+    "title": "International Law",
+    "children": []
+   },
+   {
+    "title": "Contract Law",
+    "children": []
+   },
+   {
+    "title": "Intellectual Property",
+    "children": []
+   },
+   {
+    "title": "Data Protection Law",
+    "children": []
+   },
+   {
+    "title": "Political Systems",
+    "children": []
+   },
+   {
+    "title": "Elections and Democracy",
+    "children": []
+   },
+   {
+    "title": "The European Union",
+    "children": []
+   },
+   {
+    "title": "The United Nations",
+    "children": []
+   },
+   {
+    "title": "History of Law",
+    "children": []
+   },
+   {
+    "title": "Roman Law",
+    "children": []
+   },
+   {
+    "title": "Human Rights",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Languages and Linguistics",
+  "children": [
+   {
+    "title": "Linguistics",
+    "children": []
+   },
+   {
+    "title": "Phonetics and Phonology",
+    "children": []
+   },
+   {
+    "title": "Grammar",
+    "children": []
+   },
+   {
+    "title": "Etymology",
+    "children": []
+   },
+   {
+    "title": "Writing Systems",
+    "children": []
+   },
+   {
+    "title": "Latin",
+    "children": []
+   },
+   {
+    "title": "Ancient Greek",
+    "children": []
+   },
+   {
+    "title": "German",
+    "children": []
+   },
+   {
+    "title": "English",
+    "children": []
+   },
+   {
+    "title": "Spanish",
+    "children": []
+   },
+   {
+    "title": "French",
+    "children": []
+   },
+   {
+    "title": "Italian",
+    "children": []
+   },
+   {
+    "title": "Croatian",
+    "children": []
+   },
+   {
+    "title": "Arabic",
+    "children": []
+   },
+   {
+    "title": "Mandarin Chinese",
+    "children": []
+   },
+   {
+    "title": "Language Learning Methods",
+    "children": []
+   },
+   {
+    "title": "Translation",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Literature and Arts",
+  "children": [
+   {
+    "title": "World Literature",
+    "children": []
+   },
+   {
+    "title": "Poetry",
+    "children": []
+   },
+   {
+    "title": "Drama and Theatre",
+    "children": []
+   },
+   {
+    "title": "Classical Painting",
+    "children": []
+   },
+   {
+    "title": "Sculpture",
+    "children": []
+   },
+   {
+    "title": "Architecture",
+    "children": []
+   },
+   {
+    "title": "Photography",
+    "children": []
+   },
+   {
+    "title": "Film History",
+    "children": []
+   },
+   {
+    "title": "Design and Typography",
+    "children": []
+   },
+   {
+    "title": "Mythic and Epic Literature",
+    "children": []
+   },
+   {
+    "title": "Art History Periods",
+    "children": []
+   },
+   {
+    "title": "Comics and Graphic Novels",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Music",
+  "children": [
+   {
+    "title": "Music Theory",
+    "children": []
+   },
+   {
+    "title": "History of Music",
+    "children": []
+   },
+   {
+    "title": "Classical Composers",
+    "children": []
+   },
+   {
+    "title": "Instruments",
+    "children": []
+   },
+   {
+    "title": "Gregorian Chant",
+    "children": []
+   },
+   {
+    "title": "Jazz",
+    "children": []
+   },
+   {
+    "title": "Rock and Pop",
+    "children": []
+   },
+   {
+    "title": "Electronic Music",
+    "children": []
+   },
+   {
+    "title": "Music Production",
+    "children": []
+   },
+   {
+    "title": "Opera",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Food, Farming and Home",
+  "children": [
+   {
+    "title": "Agriculture",
+    "children": []
+   },
+   {
+    "title": "Animal Husbandry",
+    "children": []
+   },
+   {
+    "title": "Soil and Fertilizer",
+    "children": []
+   },
+   {
+    "title": "Cooking Techniques",
+    "children": []
+   },
+   {
+    "title": "World Cuisines",
+    "children": []
+   },
+   {
+    "title": "Fermentation",
+    "children": []
+   },
+   {
+    "title": "Bread, Cheese and Wine",
+    "children": []
+   },
+   {
+    "title": "Beekeeping",
+    "children": []
+   },
+   {
+    "title": "Forestry",
+    "children": []
+   },
+   {
+    "title": "Home Repair",
+    "children": []
+   },
+   {
+    "title": "Sustainable Living",
+    "children": []
+   },
+   {
+    "title": "Survival Skills",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Geography and Cultures",
+  "children": [
+   {
+    "title": "Continents and Countries",
+    "children": []
+   },
+   {
+    "title": "Cities of the World",
+    "children": []
+   },
+   {
+    "title": "Rivers, Mountains and Deserts",
+    "children": []
+   },
+   {
+    "title": "Indigenous Cultures",
+    "children": []
+   },
+   {
+    "title": "Cultural Festivals",
+    "children": []
+   },
+   {
+    "title": "Migration",
+    "children": []
+   },
+   {
+    "title": "Languages of the World",
+    "children": []
+   },
+   {
+    "title": "Travel and Exploration",
+    "children": []
+   },
+   {
+    "title": "Maps and Navigation",
+    "children": []
+   },
+   {
+    "title": "Demography",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Modern History",
+  "children": [
+   {
+    "title": "Renaissance",
+    "children": []
+   },
+   {
+    "title": "Reformation",
+    "children": []
+   },
+   {
+    "title": "Age of Discovery",
+    "children": []
+   },
+   {
+    "title": "Scientific Revolution",
+    "children": []
+   },
+   {
+    "title": "Enlightenment",
+    "children": []
+   },
+   {
+    "title": "Industrial Revolution",
+    "children": []
+   },
+   {
+    "title": "French Revolution",
+    "children": []
+   },
+   {
+    "title": "World War I",
+    "children": []
+   },
+   {
+    "title": "World War II",
+    "children": []
+   },
+   {
+    "title": "Cold War",
+    "children": []
+   },
+   {
+    "title": "Decolonization",
+    "children": []
+   },
+   {
+    "title": "The Digital Revolution",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Psychology, Society, Education",
+  "children": [
+   {
+    "title": "Cognitive Psychology",
+    "children": []
+   },
+   {
+    "title": "Developmental Psychology",
+    "children": []
+   },
+   {
+    "title": "Social Psychology",
+    "children": []
+   },
+   {
+    "title": "Learning and Memory",
+    "children": []
+   },
+   {
+    "title": "Motivation",
+    "children": []
+   },
+   {
+    "title": "Sociology",
+    "children": []
+   },
+   {
+    "title": "Anthropology",
+    "children": []
+   },
+   {
+    "title": "Pedagogy",
+    "children": []
+   },
+   {
+    "title": "Study Techniques",
+    "children": []
+   },
+   {
+    "title": "Communication Skills",
+    "children": []
+   },
+   {
+    "title": "Leadership",
+    "children": []
+   },
+   {
+    "title": "Decision Making",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Sports and Games",
+  "children": [
+   {
+    "title": "Football (Soccer)",
+    "children": []
+   },
+   {
+    "title": "Athletics",
+    "children": []
+   },
+   {
+    "title": "Swimming",
+    "children": []
+   },
+   {
+    "title": "Martial Arts",
+    "children": []
+   },
+   {
+    "title": "Chess",
+    "children": []
+   },
+   {
+    "title": "Board Games",
+    "children": []
+   },
+   {
+    "title": "Video Games",
+    "children": []
+   },
+   {
+    "title": "Olympic Games",
+    "children": []
+   },
+   {
+    "title": "Fitness and Training",
+    "children": []
+   },
+   {
+    "title": "Mountaineering",
+    "children": []
+   }
+  ]
+ },
+ {
+  "title": "Curiosities and Legends",
+  "children": [
+   {
+    "title": "Titanic Disaster",
+    "children": []
+   },
+   {
+    "title": "Jack the Ripper Case",
+    "children": []
+   },
+   {
+    "title": "Bermuda Triangle Legend",
+    "children": []
+   },
+   {
+    "title": "Famous Unsolved Mysteries",
+    "children": []
+   },
+   {
+    "title": "Urban Legends",
+    "children": []
+   },
+   {
+    "title": "Lost Civilizations",
+    "children": []
+   },
+   {
+    "title": "Great Inventors",
+    "children": []
+   },
+   {
+    "title": "Famous Hoaxes",
+    "children": []
+   }
   ]
  }
 ]
